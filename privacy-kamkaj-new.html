@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KamKaj — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap">
+<style>
+  :root {
+    --primary: #087DF5; --primary-dark: #0665C4; --primary-light: #EAF4FF;
+    --navy: #07336B; --text: #07336B; --text-secondary: #3C5A80; --text-muted: #7B93B0;
+    --background: #EAF4FF; --card: #FFFFFF; --border: #D6E8FB;
+    --warning: #F59E0B; --warning-light: #FEF3C7;
+    --gold: #F5A623;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--background); color: var(--text); font-family: "Inter","Noto Sans Devanagari",system-ui,sans-serif; line-height: 1.65; }
+  body[data-lang="hi"] { font-family: "Noto Sans Devanagari","Inter",system-ui,sans-serif; line-height: 1.85; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 20px 20px 72px; }
+
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0 18px; flex-wrap: wrap; position: sticky; top: 0; background: var(--background); z-index: 5; }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-mark { width: 38px; height: 38px; border-radius: 10px; background: var(--primary); color: #fff; font-weight: 800; font-size: 17px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .brand-name { font-weight: 800; font-size: 1.1rem; color: var(--navy); }
+  .langtoggle { display: flex; gap: 2px; background: #fff; border: 1.5px solid var(--border); border-radius: 999px; padding: 3px; }
+  .langtoggle button { border: none; background: none; padding: 6px 14px; border-radius: 999px; font-family: inherit; font-size: 0.82rem; font-weight: 700; color: var(--text-secondary); cursor: pointer; }
+  .langtoggle button[aria-pressed="true"] { background: var(--primary); color: #fff; }
+
+  nav.doclinks { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+  nav.doclinks a { font-size: 0.85rem; font-weight: 700; padding: 8px 14px; border-radius: 999px; text-decoration: none; border: 1.5px solid var(--border); background: #fff; color: var(--text-secondary); }
+  nav.doclinks a[aria-current="page"] { background: var(--primary-light); border-color: var(--primary); color: var(--primary-dark); }
+
+  h1 { font-size: clamp(1.4rem, 5vw, 1.75rem); font-weight: 800; letter-spacing: -0.01em; margin: 0 0 8px; color: var(--navy); }
+  .meta { font-size: 0.85rem; color: var(--text-muted); margin: 0 0 24px; line-height: 1.6; }
+  .meta b { color: var(--text-secondary); }
+
+  .short { background: #fff; border: 1.5px solid var(--border); border-radius: 14px; padding: 16px 18px; margin-bottom: 24px; }
+  .short h2 { margin-top: 0; }
+  .short ul { margin: 0; padding-left: 20px; }
+  .short li { margin-bottom: 8px; }
+
+  section.clause { padding-top: 22px; scroll-margin-top: 70px; }
+  section.clause + section.clause { border-top: 1px solid var(--border); }
+  h2 { font-size: 1.08rem; font-weight: 800; color: var(--navy); margin: 0 0 10px; }
+  h3 { font-size: 0.95rem; font-weight: 700; color: var(--navy); margin: 16px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  strong { color: var(--navy); }
+
+  .callout { background: var(--warning-light); border-left: 4px solid var(--warning); border-radius: 0 10px 10px 0; padding: 12px 16px; margin: 0 0 12px; font-size: 0.92rem; }
+  .action { background: var(--primary-light); border-left: 4px solid var(--primary); border-radius: 0 10px 10px 0; padding: 12px 16px; margin: 0 0 12px; font-size: 0.92rem; }
+
+  .tablewrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; margin: 0 0 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; min-width: 480px; }
+  th { background: var(--primary-light); text-align: left; padding: 8px 12px; font-weight: 700; color: var(--navy); border-bottom: 1px solid var(--border); }
+  td { padding: 9px 12px; border-bottom: 1px solid var(--border); color: var(--text-secondary); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+
+  footer.page { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted); font-size: 0.8rem; }
+</style>
+</head>
+<body data-lang="en">
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand"><div class="brand-mark">KK</div><div class="brand-name">KamKaj</div></div>
+    <div class="langtoggle" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">English</button>
+      <button type="button" data-lang-btn="hi" aria-pressed="false">हिंदी</button>
+    </div>
+  </header>
+
+  <nav class="doclinks">
+    <a href="terms-kamkaj-new.html" data-en="Terms of Use" data-hi="इस्तेमाल की शर्तें">Terms of Use</a>
+    <a href="privacy-kamkaj-new.html" aria-current="page" data-en="Privacy Policy" data-hi="प्राइवेसी पॉलिसी">Privacy Policy</a>
+    <a href="payment-kamkaj-new.html" data-en="Payment Terms" data-hi="पेमेंट की शर्तें">Payment Terms</a>
+    <a href="cancellation-kamkaj-new.html" data-en="Cancellation Policy" data-hi="कैंसिल करने के नियम">Cancellation Policy</a>
+    <a href="disputes-kamkaj-new.html" data-en="Dispute Policy" data-hi="झगड़ा सुलझाने के नियम">Dispute Policy</a>
+    <a href="delete-account-kamkaj-new.html" data-en="Delete Account" data-hi="अकाउंट डिलीट करें">Delete Account</a>
+  </nav>
+
+  <div data-pane="en">
+    <h1>KamKaj — Privacy Policy</h1>
+    <p class="meta"><b>Version:</b> 0.3 &nbsp;·&nbsp; <b>Last updated:</b> 24 December 2026 &nbsp;·&nbsp; <b>Responsible for your data:</b> Ravishankar Tiwari (sole proprietor), ravit96430@gmail.com</p>
+  </div>
+  <div data-pane="hi" hidden>
+    <h1>KamKaj — प्राइवेसी पॉलिसी</h1>
+    <p class="meta"><b>वर्ज़न:</b> 0.3 &nbsp;·&nbsp; <b>आख़िरी बदलाव:</b> 24 दिसंबर 2026 &nbsp;·&nbsp; <b>आपके डेटा के ज़िम्मेदार:</b> रविशंकर तिवारी (अकेले मालिक), ravit96430@gmail.com</p>
+    <p class="callout">यह हिंदी में पूरी पॉलिसी है। अगर हिंदी और अंग्रेज़ी में कोई फ़र्क़ लगे, तो अंग्रेज़ी वाली बात मानी जाएगी।</p>
+  </div>
+
+  <div class="short" data-pane="en">
+    <h2>The short version</h2>
+    <ul>
+      <li>We keep your name, gender, area, photo and work history so the app works.</li>
+      <li><strong>We do not ask for any government ID card or ID number.</strong></li>
+      <li><strong>Workers:</strong> someone hiring can see your phone number to call you about work, only after you agree (see §3). We tell you every time.</li>
+      <li>Job posters you share are shown to other users, with your first name.</li>
+      <li>Your location is used to show a rough distance to jobs, never your exact position.</li>
+      <li>We do not sell your data or show you ads.</li>
+      <li>You can delete your account any time, in the app — see §6.</li>
+    </ul>
+  </div>
+  <div class="short" data-pane="hi" hidden>
+    <h2>छोटे में</h2>
+    <ul>
+      <li>ऐप चलाने के लिए हम आपका नाम, लिंग, इलाका, फ़ोटो और काम का रिकॉर्ड रखते हैं।</li>
+      <li><strong>हम कोई सरकारी पहचान पत्र या उसका नंबर नहीं मांगते।</strong></li>
+      <li><strong>वर्कर:</strong> लोग रखने वाले काम के लिए फ़ोन करने को आपका नंबर देख सकते हैं — सिर्फ़ आपकी मंज़ूरी के बाद (हिस्सा 3 देखें)। हर बार आपको बताया जाता है।</li>
+      <li>आप जो नौकरी के पोस्टर शेयर करते हैं, वे आपके पहले नाम के साथ दूसरों को दिखते हैं।</li>
+      <li>आपकी जगह से सिर्फ़ काम की मोटी दूरी दिखाई जाती है, आपकी असली जगह कभी नहीं।</li>
+      <li>हम आपका डेटा बेचते नहीं, और विज्ञापन नहीं दिखाते।</li>
+      <li>आप कभी भी ऐप में अपना अकाउंट डिलीट कर सकते हैं — हिस्सा 6 देखें।</li>
+    </ul>
+  </div>
+
+  <div data-pane="en">
+    <section class="clause" id="p1"><h2>1. What we collect, and why</h2>
+      <h3>You give us</h3>
+      <div class="tablewrap"><table><thead><tr><th>What</th><th>Why</th><th>Who else sees it</th></tr></thead><tbody>
+        <tr><td>Mobile number</td><td>It is how you sign in</td><td><strong>Workers:</strong> someone hiring, only after you agree (§3). <strong>People hiring:</strong> nobody.</td></tr>
+        <tr><td>Name</td><td>So the other side knows who they are dealing with</td><td>Other signed-in users</td></tr>
+        <tr><td>Gender</td><td>Some jobs genuinely need it</td><td>Other signed-in users</td></tr>
+        <tr><td>Area / address</td><td>To match you with nearby work</td><td>Other signed-in users (area only)</td></tr>
+        <tr><td>Photo</td><td>So people can recognise you</td><td>Other signed-in users</td></tr>
+        <tr><td>Skills, experience, expected pay, "About me"</td><td>Job matching</td><td>Other signed-in users — don't write your phone number here</td></tr>
+        <tr><td>Parent/spouse name (optional)</td><td>Names repeat; helps tell people apart</td><td>Other signed-in users</td></tr>
+        <tr><td>Company name, logo, type of business, city, "about", website</td><td>So workers know who is hiring</td><td>Other signed-in users</td></tr>
+        <tr><td>GSTIN, CIN, official email, HR phone (optional)</td><td>To check the business is real</td><td>Only our team</td></tr>
+        <tr><td>Job poster photo, the place it was taken, work type, and a phone number printed on it</td><td>To show job notices near workers</td><td>Other signed-in users, after our team checks it — with your first name</td></tr>
+        <tr><td>Reports you make, and people you block</td><td>To keep people safe</td><td>Only our team. The reported person is not told who reported.</td></tr>
+      </tbody></table></div>
+      <h3>Created as you use KamKaj</h3>
+      <p>Jobs you post or apply to, shortlists and hiring status, ratings given and received, completed and cancelled job counts, messages about a job, and when someone revealed your number.</p>
+      <h3>Your phone</h3>
+      <div class="tablewrap"><table><thead><tr><th>What</th><th>Why</th><th>Notes</th></tr></thead><tbody>
+        <tr><td>Location</td><td>To show distance to jobs, and the place of a poster you share</td><td>Only while the app is open. We never ask for background location.</td></tr>
+        <tr><td>Camera / photos</td><td>Profile photo, company logo, job and poster photos</td><td>Only when you tap the button. Poster text is read on your own phone.</td></tr>
+        <tr><td>Microphone</td><td>Speaking instead of typing</td><td>Only while you are speaking. Your phone's own speech service (for example Google on Android) turns your voice into text. We receive only the text, never the recording.</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="clause" id="p2"><h2>2. What we do NOT collect</h2>
+      <ul>
+        <li><strong>Any government ID card or ID number.</strong> The app does not ask for one. Please don't type one anywhere in the app.</li>
+        <li><strong>Your phone number in your profile.</strong> It lives in the sign-in system, not in profile records others browse. The only exception is the contact-reveal feature in §3, which needs your agreement first.</li>
+        <li><strong>Your location in the background.</strong> Only while you're using the app.</li>
+        <li><strong>Voice recordings.</strong> Only the text you see.</li>
+      </ul>
+    </section>
+
+    <section class="clause" id="p3"><h2>3. Who your data is shared with</h2>
+      <p><strong>Other signed-in users</strong> — your name, photo, area, skills, "About me", rating and job history; company details listed as public in §1; and posters you share. Never your full address unless you made it your area.</p>
+      <p><strong>Your phone number, specifically — workers only.</strong> Someone hiring can reveal it, one time, with the "Reveal Phone &amp; Contact" (फ़ोन नंबर देखें) button on your profile — never automatically, never just by browsing or messaging you. Before this can happen, you must agree to it: when you join, or the first time this feature is shown to you, we show a summary that names this feature, with a checkbox that is not ticked in advance. If you haven't agreed, nobody can reveal your number. Once revealed:</p>
+      <ul>
+        <li>You are told, every time.</li>
+        <li>It is currently free; any future fee would be shown in the app first.</li>
+        <li>We keep a record of the reveal (who, when, which job) — not any call.</li>
+        <li>The same person cannot reveal it again or be charged twice.</li>
+        <li><strong>We cannot make anyone forget a number they already have.</strong> Deleting your account or turning off availability stops future reveals. See §6 to report misuse.</li>
+      </ul>
+      <p><strong>Service providers working for us:</strong> Supabase (hosts our database and photos), our SMS provider (sends your sign-in code), and Google / Apple (app store, push notifications, and your phone's speech service). They use your data only to provide that service.</p>
+      <p><strong>Nobody else.</strong> We do not sell your data and do not share it with advertisers.</p>
+      <p>We may disclose information if the law requires it, or where it is genuinely needed to prevent serious harm.</p>
+    </section>
+
+    <section class="clause" id="p4"><h2>4. Location, specifically</h2>
+      <ul>
+        <li>Someone hiring sees only a rough <em>distance band</em> to a worker — "Under 2 km", "2–5 km", "5–10 km" or "10+ km" — never an exact figure or position.</li>
+        <li>A <strong>job's</strong> location is shown to workers, because they have to travel there. A home address of someone hiring is not shared unless they choose it as the work place.</li>
+        <li>A <strong>poster's</strong> place (where you photographed it) is shown to workers so they can find the shop.</li>
+      </ul>
+    </section>
+
+    <section class="clause" id="p5"><h2>5. How long we keep it</h2>
+      <div class="tablewrap"><table><thead><tr><th>Data</th><th>How long</th></tr></thead><tbody>
+        <tr><td>Profile, company profile, jobs, applications, messages, ratings</td><td>Until you delete your account</td></tr>
+        <tr><td>Job posters you share</td><td>Shown to others for 7 days, then hidden; deleted when you delete your account</td></tr>
+        <tr><td>Reports and blocks</td><td>Blocks: until either account is deleted. Reports: kept for safety; when an account is deleted, its name is removed from the report.</td></tr>
+        <tr><td>Payment and contact-reveal records</td><td>Kept with your name and identity removed, for as long as tax and accounts law requires (up to 8 years)</td></tr>
+        <tr><td>Your agreement to these documents</td><td>Kept as proof of which version you accepted</td></tr>
+        <tr><td>Technical logs held by our hosting provider</td><td>For a limited time set by the provider, then deleted</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="clause" id="p6"><h2>6. Your rights and choices</h2>
+      <ul>
+        <li><strong>See your data</strong> — most of it is on your profile screen. Ask us for a summary of everything we hold.</li>
+        <li><strong>Correct it</strong> — every profile field can be edited in the app.</li>
+        <li><strong>Withdraw your agreement / delete your account</strong> — Profile → Delete Account, in the app, any time. This removes your profile, photos, location, jobs, posters, applications, messages and ratings. It usually finishes within minutes; if a step fails, our team completes it. It cannot be undone. Can't sign in? Use the <a href="delete-account-kamkaj-new.html">Delete Account page</a> or email us.</li>
+        <li><strong>Turn off permissions</strong> — location, camera and microphone can be switched off in your phone's settings.</li>
+        <li><strong>Nominate someone</strong> — you can tell us who may use these rights for you if you die or cannot act yourself.</li>
+        <li><strong>Report misuse of your number</strong> — tell us; we can act on that person's account.</li>
+        <li><strong>Complain</strong> — first to our Grievance Officer (§10). If you are not satisfied, you can complain to the <strong>Data Protection Board of India</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="clause" id="p7"><h2>7. Security</h2>
+      <p>Access is controlled inside the database itself, not just in the app: the database refuses data the requester is not entitled to, even if the app were changed. Admin accounts need a password and a second factor. Admin actions are logged.</p>
+      <p>No system is perfectly secure. If a data breach affects you, we will tell you and the Data Protection Board as soon as we know — what happened, and what you can do.</p>
+    </section>
+
+    <section class="clause" id="p8"><h2>8. Children</h2>
+      <p>KamKaj is only for people aged 18 or over. We do not knowingly keep data about children. Tell us if you believe we have, and we will delete it.</p>
+    </section>
+
+    <section class="clause" id="p9"><h2>9. Changes</h2>
+      <p>If we change this policy in a way that matters, we will ask you to read and accept the new version in the app, and we record which version you accepted.</p>
+    </section>
+
+    <section class="clause" id="p10"><h2>10. Contact and Grievance Officer</h2>
+      <p><strong>Ravishankar Tiwari</strong> — Grievance Officer and the person who answers questions about your data.<br>Email: <strong>ravit96430@gmail.com</strong>, or the WhatsApp help button in the app.</p>
+      <p>We confirm your complaint within <strong>24 hours</strong> and resolve it within <strong>15 days</strong>.</p>
+    </section>
+  </div>
+
+  <div data-pane="hi" hidden>
+    <section class="clause" id="ph1"><h2>1. हम क्या रखते हैं, और क्यों</h2>
+      <h3>जो आप देते हैं</h3>
+      <div class="tablewrap"><table><thead><tr><th>क्या</th><th>क्यों</th><th>और कौन देखता है</th></tr></thead><tbody>
+        <tr><td>मोबाइल नंबर</td><td>इसी से आप लॉगिन करते हैं</td><td><strong>वर्कर:</strong> लोग रखने वाले, सिर्फ़ आपकी मंज़ूरी के बाद (हिस्सा 3)। <strong>लोग रखने वाले:</strong> कोई नहीं।</td></tr>
+        <tr><td>नाम</td><td>ताकि सामने वाले को पता हो कि किससे बात हो रही है</td><td>ऐप में लॉगिन किए दूसरे लोग</td></tr>
+        <tr><td>लिंग</td><td>कुछ कामों में ज़रूरी होता है</td><td>ऐप में लॉगिन किए दूसरे लोग</td></tr>
+        <tr><td>इलाका / पता</td><td>पास का काम मिलाने के लिए</td><td>ऐप में लॉगिन किए दूसरे लोग (सिर्फ़ इलाका)</td></tr>
+        <tr><td>फ़ोटो</td><td>ताकि लोग आपको पहचान सकें</td><td>ऐप में लॉगिन किए दूसरे लोग</td></tr>
+        <tr><td>काम, अनुभव, कितने पैसे चाहिए, "मेरे बारे में"</td><td>सही काम मिलाने के लिए</td><td>ऐप में लॉगिन किए दूसरे लोग — यहां अपना फ़ोन नंबर न लिखें</td></tr>
+        <tr><td>पिता/पति/पत्नी का नाम (ज़रूरी नहीं)</td><td>एक जैसे नाम वालों में फ़र्क़ के लिए</td><td>ऐप में लॉगिन किए दूसरे लोग</td></tr>
+        <tr><td>कंपनी का नाम, लोगो, बिज़नेस का प्रकार, शहर, "कंपनी के बारे में", वेबसाइट</td><td>ताकि वर्कर जानें कि कौन लोग रख रहा है</td><td>ऐप में लॉगिन किए दूसरे लोग</td></tr>
+        <tr><td>GSTIN, CIN, ऑफ़िस ईमेल, HR नंबर (ज़रूरी नहीं)</td><td>बिज़नेस सच्चा है, यह जांचने के लिए</td><td>सिर्फ़ हमारी टीम</td></tr>
+        <tr><td>नौकरी के पोस्टर की फ़ोटो, वह जगह, काम का प्रकार, और पोस्टर पर छपा फ़ोन नंबर</td><td>वर्करों को पास की नौकरियां दिखाने के लिए</td><td>हमारी टीम की जांच के बाद दूसरे लोग — आपके पहले नाम के साथ</td></tr>
+        <tr><td>आपकी शिकायतें, और जिन्हें आपने ब्लॉक किया</td><td>लोगों की सुरक्षा के लिए</td><td>सिर्फ़ हमारी टीम। जिसकी शिकायत हुई, उसे नहीं बताया जाता कि किसने की।</td></tr>
+      </tbody></table></div>
+      <h3>ऐप इस्तेमाल करने से बनने वाला रिकॉर्ड</h3>
+      <p>आपके पोस्ट किए या अप्लाई किए काम, शॉर्टलिस्ट और रखे जाने की जानकारी, दी और मिली रेटिंग, पूरे और कैंसिल हुए कामों की गिनती, काम से जुड़े मैसेज, और किसने कब आपका नंबर देखा।</p>
+      <h3>आपके फ़ोन से</h3>
+      <div class="tablewrap"><table><thead><tr><th>क्या</th><th>क्यों</th><th>ध्यान दें</th></tr></thead><tbody>
+        <tr><td>जगह (लोकेशन)</td><td>काम की दूरी दिखाने, और शेयर किए पोस्टर की जगह के लिए</td><td>सिर्फ़ जब ऐप खुला हो। हम ऐप बंद होने पर जगह कभी नहीं लेते।</td></tr>
+        <tr><td>कैमरा / फ़ोटो</td><td>प्रोफ़ाइल फ़ोटो, कंपनी लोगो, काम और पोस्टर की फ़ोटो</td><td>सिर्फ़ बटन दबाने पर। पोस्टर के शब्द आपके ही फ़ोन पर पढ़े जाते हैं।</td></tr>
+        <tr><td>माइक</td><td>लिखने की जगह बोलने के लिए</td><td>सिर्फ़ जब आप बोल रहे हों। आपके फ़ोन की अपनी सेवा (जैसे Android पर Google) आवाज़ को शब्दों में बदलती है। हमें सिर्फ़ शब्द मिलते हैं, आवाज़ की रिकॉर्डिंग नहीं।</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="clause" id="ph2"><h2>2. हम क्या नहीं लेते</h2>
+      <ul>
+        <li><strong>कोई सरकारी पहचान पत्र या उसका नंबर।</strong> ऐप यह नहीं मांगता। कृपया ऐप में कहीं भी ऐसा नंबर न लिखें।</li>
+        <li><strong>प्रोफ़ाइल में आपका फ़ोन नंबर।</strong> यह लॉगिन सिस्टम में रहता है, उस प्रोफ़ाइल में नहीं जो दूसरे देखते हैं। सिर्फ़ हिस्सा 3 वाला "नंबर देखें" फ़ीचर अलग है, और उसके लिए पहले आपकी मंज़ूरी चाहिए।</li>
+        <li><strong>ऐप बंद होने पर आपकी जगह।</strong> सिर्फ़ जब आप ऐप इस्तेमाल कर रहे हों।</li>
+        <li><strong>आवाज़ की रिकॉर्डिंग।</strong> सिर्फ़ वे शब्द जो आपको दिखते हैं।</li>
+      </ul>
+    </section>
+
+    <section class="clause" id="ph3"><h2>3. आपका डेटा किसे दिखता है</h2>
+      <p><strong>ऐप में लॉगिन किए दूसरे लोग</strong> — आपका नाम, फ़ोटो, इलाका, काम, "मेरे बारे में", रेटिंग और काम का रिकॉर्ड; हिस्सा 1 में बताई कंपनी की खुली जानकारी; और आपके शेयर किए पोस्टर। आपका पूरा पता कभी नहीं, जब तक आपने उसे अपना इलाका न बनाया हो।</p>
+      <p><strong>आपका फ़ोन नंबर — सिर्फ़ वर्करों के लिए।</strong> लोग रखने वाले आपकी प्रोफ़ाइल पर "फ़ोन नंबर देखें" बटन से इसे एक बार देख सकते हैं — अपने-आप कभी नहीं, सिर्फ़ प्रोफ़ाइल देखने या मैसेज करने से भी नहीं। इसके लिए पहले आपकी मंज़ूरी चाहिए: जुड़ते समय, या जब यह फ़ीचर पहली बार दिखे, हम इसका नाम लिखकर दिखाते हैं, और एक खाली डिब्बा होता है जिस पर पहले से टिक नहीं होता। अगर आपने मंज़ूरी नहीं दी, तो कोई आपका नंबर नहीं देख सकता। नंबर देखे जाने पर:</p>
+      <ul>
+        <li>हर बार आपको बताया जाता है।</li>
+        <li>अभी यह मुफ़्त है; आगे कोई फ़ीस हुई तो पहले ऐप में दिखाई जाएगी।</li>
+        <li>हम सिर्फ़ यह रिकॉर्ड रखते हैं कि किसने, कब, किस काम के लिए देखा — कोई कॉल नहीं।</li>
+        <li>वही व्यक्ति दोबारा नहीं देख सकता, न उससे दोबारा फ़ीस ली जाती है।</li>
+        <li><strong>किसी के पास पहले से आया नंबर हम भुलवा नहीं सकते।</strong> अकाउंट डिलीट करने या "काम के लिए तैयार" बंद करने से आगे कोई नहीं देख पाएगा। ग़लत इस्तेमाल की शिकायत के लिए हिस्सा 6 देखें।</li>
+      </ul>
+      <p><strong>हमारे लिए काम करने वाली कंपनियां:</strong> Supabase (हमारा डेटा और फ़ोटो रखती है), SMS भेजने वाली कंपनी (लॉगिन कोड भेजती है), और Google / Apple (ऐप स्टोर, सूचनाएं, और फ़ोन की बोलकर लिखने वाली सेवा)। ये आपका डेटा सिर्फ़ अपनी यही सेवा देने के लिए इस्तेमाल करती हैं।</p>
+      <p><strong>और कोई नहीं।</strong> हम आपका डेटा बेचते नहीं, और विज्ञापन वालों को नहीं देते।</p>
+      <p>क़ानून के कहने पर, या किसी बड़े नुकसान को रोकने के लिए सच में ज़रूरी हो, तो हम जानकारी दे सकते हैं।</p>
+    </section>
+
+    <section class="clause" id="ph4"><h2>4. जगह (लोकेशन) के बारे में</h2>
+      <ul>
+        <li>लोग रखने वालों को वर्कर की सिर्फ़ मोटी दूरी दिखती है — "2 km से कम", "2–5 km", "5–10 km" या "10+ km" — असली दूरी या जगह कभी नहीं।</li>
+        <li><strong>काम की</strong> जगह वर्करों को दिखती है, क्योंकि उन्हें वहां जाना है। लोग रखने वाले के घर का पता तभी दिखता है जब वे उसे काम की जगह चुनें।</li>
+        <li><strong>पोस्टर की</strong> जगह (जहां आपने फ़ोटो ली) वर्करों को दिखती है, ताकि वे दुकान ढूंढ सकें।</li>
+      </ul>
+    </section>
+
+    <section class="clause" id="ph5"><h2>5. हम कब तक रखते हैं</h2>
+      <div class="tablewrap"><table><thead><tr><th>डेटा</th><th>कब तक</th></tr></thead><tbody>
+        <tr><td>प्रोफ़ाइल, कंपनी प्रोफ़ाइल, काम, अप्लाई, मैसेज, रेटिंग</td><td>जब तक आप अकाउंट डिलीट न करें</td></tr>
+        <tr><td>आपके शेयर किए पोस्टर</td><td>7 दिन दूसरों को दिखते हैं, फिर छिप जाते हैं; अकाउंट डिलीट करने पर मिट जाते हैं</td></tr>
+        <tr><td>शिकायतें और ब्लॉक</td><td>ब्लॉक: जब तक दोनों में से कोई अकाउंट डिलीट न हो। शिकायतें: सुरक्षा के लिए रखी जाती हैं; अकाउंट डिलीट होने पर उसमें से नाम हटा दिया जाता है।</td></tr>
+        <tr><td>पेमेंट और नंबर देखने का रिकॉर्ड</td><td>आपका नाम और पहचान हटाकर, जितना टैक्स और हिसाब-किताब के क़ानून में ज़रूरी है (8 साल तक)</td></tr>
+        <tr><td>इन शर्तों पर आपकी मंज़ूरी</td><td>सबूत के तौर पर कि आपने कौन सा वर्ज़न माना</td></tr>
+        <tr><td>हमारी होस्टिंग कंपनी के तकनीकी लॉग</td><td>कंपनी के तय किए थोड़े समय तक, फिर मिट जाते हैं</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="clause" id="ph6"><h2>6. आपके हक़</h2>
+      <ul>
+        <li><strong>अपना डेटा देखें</strong> — ज़्यादातर आपकी प्रोफ़ाइल पर है। हमसे पूरी जानकारी की लिस्ट भी मांग सकते हैं।</li>
+        <li><strong>ठीक करें</strong> — प्रोफ़ाइल की हर बात ऐप में बदली जा सकती है।</li>
+        <li><strong>मंज़ूरी वापस लें / अकाउंट डिलीट करें</strong> — प्रोफ़ाइल → अकाउंट डिलीट करें, ऐप में, कभी भी। इससे आपकी प्रोफ़ाइल, फ़ोटो, जगह, काम, पोस्टर, अप्लाई, मैसेज और रेटिंग मिट जाते हैं। आमतौर पर कुछ मिनट में हो जाता है; कोई कदम अटके तो हमारी टीम पूरा करती है। यह वापस नहीं हो सकता। लॉगिन नहीं हो रहा? <a href="delete-account-kamkaj-new.html">अकाउंट डिलीट पेज</a> इस्तेमाल करें या ईमेल करें।</li>
+        <li><strong>इजाज़त बंद करें</strong> — जगह, कैमरा और माइक फ़ोन की सेटिंग में बंद कर सकते हैं।</li>
+        <li><strong>किसी को चुनें</strong> — आप बता सकते हैं कि आपकी मौत या आपके न कर पाने पर ये हक़ आपकी तरफ़ से कौन इस्तेमाल करेगा।</li>
+        <li><strong>नंबर के ग़लत इस्तेमाल की शिकायत</strong> — हमें बताएं; हम उस व्यक्ति के अकाउंट पर कार्रवाई कर सकते हैं।</li>
+        <li><strong>शिकायत</strong> — पहले हमारे शिकायत अधिकारी से (हिस्सा 10)। हल से ख़ुश न हों, तो <strong>Data Protection Board of India</strong> में शिकायत कर सकते हैं।</li>
+      </ul>
+    </section>
+
+    <section class="clause" id="ph7"><h2>7. सुरक्षा</h2>
+      <p>डेटा तक पहुंच डेटाबेस के अंदर ही रोकी जाती है, सिर्फ़ ऐप में नहीं: अगर ऐप बदल भी दिया जाए, तब भी डेटाबेस वह डेटा नहीं देता जिसका हक़ नहीं। एडमिन अकाउंट के लिए पासवर्ड और एक दूसरा कोड चाहिए। एडमिन के काम का रिकॉर्ड रहता है।</p>
+      <p>कोई भी सिस्टम पूरी तरह सुरक्षित नहीं होता। अगर आपके डेटा के साथ कुछ गलत होता है, तो पता चलते ही हम आपको और Data Protection Board को बताएंगे — क्या हुआ और आप क्या करें।</p>
+    </section>
+
+    <section class="clause" id="ph8"><h2>8. बच्चे</h2>
+      <p>KamKaj सिर्फ़ 18 साल या उससे बड़े लोगों के लिए है। हम जानबूझकर बच्चों का डेटा नहीं रखते। ऐसा लगे तो हमें बताएं, हम उसे मिटा देंगे।</p>
+    </section>
+
+    <section class="clause" id="ph9"><h2>9. बदलाव</h2>
+      <p>अगर हम इस पॉलिसी में कोई अहम बदलाव करते हैं, तो ऐप में नया वर्ज़न पढ़कर मानने को कहेंगे, और दर्ज रखेंगे कि आपने कौन सा वर्ज़न माना।</p>
+    </section>
+
+    <section class="clause" id="ph10"><h2>10. संपर्क और शिकायत अधिकारी</h2>
+      <p><strong>रविशंकर तिवारी</strong> — शिकायत अधिकारी, और आपके डेटा से जुड़े सवालों का जवाब देने वाले।<br>ईमेल: <strong>ravit96430@gmail.com</strong>, या ऐप में WhatsApp मदद बटन।</p>
+      <p>हम <strong>24 घंटे</strong> में शिकायत मिलने की पुष्टि करेंगे और <strong>15 दिन</strong> में हल करेंगे।</p>
+    </section>
+  </div>
+
+  <footer class="page">KamKaj</footer>
+</div>
+
+<script>
+  document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var lang = btn.getAttribute('data-lang-btn');
+      document.body.setAttribute('data-lang', lang);
+      document.querySelectorAll('[data-lang-btn]').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      document.querySelectorAll('[data-pane]').forEach(function (el) { el.hidden = el.getAttribute('data-pane') !== lang; });
+      document.querySelectorAll('[data-en][data-hi]').forEach(function (el) { el.textContent = el.getAttribute('data-' + lang); });
+    });
+  });
+</script>
+</body>
+</html>

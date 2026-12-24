@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KamKaj — Terms of Use</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap">
+<style>
+  /* Colour tokens sourced directly from src/constants/Colors.ts — kept in
+     sync by hand, same convention as web/delete-account.html. */
+  :root {
+    --primary: #087DF5; --primary-dark: #0665C4; --primary-light: #EAF4FF;
+    --navy: #07336B; --text: #07336B; --text-secondary: #3C5A80; --text-muted: #7B93B0;
+    --background: #EAF4FF; --card: #FFFFFF; --border: #D6E8FB;
+    --warning: #F59E0B; --warning-light: #FEF3C7;
+    --gold: #F5A623;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--background); color: var(--text); font-family: "Inter","Noto Sans Devanagari",system-ui,sans-serif; line-height: 1.65; }
+  body[data-lang="hi"] { font-family: "Noto Sans Devanagari","Inter",system-ui,sans-serif; line-height: 1.85; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 20px 20px 72px; }
+
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0 18px; flex-wrap: wrap; position: sticky; top: 0; background: var(--background); z-index: 5; }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-mark { width: 38px; height: 38px; border-radius: 10px; background: var(--primary); color: #fff; font-weight: 800; font-size: 17px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .brand-name { font-weight: 800; font-size: 1.1rem; color: var(--navy); }
+  .langtoggle { display: flex; gap: 2px; background: #fff; border: 1.5px solid var(--border); border-radius: 999px; padding: 3px; }
+  .langtoggle button { border: none; background: none; padding: 6px 14px; border-radius: 999px; font-family: inherit; font-size: 0.82rem; font-weight: 700; color: var(--text-secondary); cursor: pointer; }
+  .langtoggle button[aria-pressed="true"] { background: var(--primary); color: #fff; }
+
+  nav.doclinks { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+  nav.doclinks a { font-size: 0.85rem; font-weight: 700; padding: 8px 14px; border-radius: 999px; text-decoration: none; border: 1.5px solid var(--border); background: #fff; color: var(--text-secondary); }
+  nav.doclinks a[aria-current="page"] { background: var(--primary-light); border-color: var(--primary); color: var(--primary-dark); }
+
+  h1 { font-size: clamp(1.4rem, 5vw, 1.75rem); font-weight: 800; letter-spacing: -0.01em; margin: 0 0 8px; color: var(--navy); }
+  .meta { font-size: 0.85rem; color: var(--text-muted); margin: 0 0 24px; line-height: 1.6; }
+  .meta b { color: var(--text-secondary); }
+
+  .doc-nav { background: #fff; border: 1.5px solid var(--border); border-radius: 14px; padding: 14px 16px; margin-bottom: 24px; }
+  .doc-nav summary { font-weight: 700; cursor: pointer; color: var(--navy); }
+  .doc-nav ol { margin: 10px 0 0; padding-left: 20px; columns: 2; column-gap: 20px; }
+  .doc-nav li { margin-bottom: 4px; font-size: 0.88rem; }
+  .doc-nav a { color: var(--primary-dark); text-decoration: none; }
+
+  section.clause { padding-top: 22px; scroll-margin-top: 70px; }
+  section.clause + section.clause { border-top: 1px solid var(--border); }
+  h2 { font-size: 1.08rem; font-weight: 800; color: var(--navy); margin: 0 0 10px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  strong { color: var(--navy); }
+
+  .callout { background: var(--warning-light); border-left: 4px solid var(--warning); border-radius: 0 10px 10px 0; padding: 12px 16px; margin: 0 0 12px; font-size: 0.92rem; }
+
+  footer.page { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted); font-size: 0.8rem; }
+</style>
+</head>
+<body data-lang="en">
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand"><div class="brand-mark">KK</div><div class="brand-name">KamKaj</div></div>
+    <div class="langtoggle" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">English</button>
+      <button type="button" data-lang-btn="hi" aria-pressed="false">हिंदी</button>
+    </div>
+  </header>
+
+  <nav class="doclinks">
+    <a href="terms-kamkaj-new.html" aria-current="page" data-en="Terms of Use" data-hi="इस्तेमाल की शर्तें">Terms of Use</a>
+    <a href="privacy-kamkaj-new.html" data-en="Privacy Policy" data-hi="प्राइवेसी पॉलिसी">Privacy Policy</a>
+    <a href="payment-kamkaj-new.html" data-en="Payment Terms" data-hi="पेमेंट की शर्तें">Payment Terms</a>
+    <a href="cancellation-kamkaj-new.html" data-en="Cancellation Policy" data-hi="कैंसिल करने के नियम">Cancellation Policy</a>
+    <a href="disputes-kamkaj-new.html" data-en="Dispute Policy" data-hi="झगड़ा सुलझाने के नियम">Dispute Policy</a>
+    <a href="delete-account-kamkaj-new.html" data-en="Delete Account" data-hi="अकाउंट डिलीट करें">Delete Account</a>
+  </nav>
+
+  <div data-pane="en">
+    <h1>KamKaj — Terms of Use</h1>
+    <p class="meta"><b>Version:</b> 0.3 &nbsp;·&nbsp; <b>Last updated:</b> 24 December 2026 &nbsp;·&nbsp; <b>Operator:</b> Ravishankar Tiwari (sole proprietor) &nbsp;·&nbsp; <b>Grievance Officer:</b> Ravishankar Tiwari, ravit96430@gmail.com</p>
+  </div>
+  <div data-pane="hi" hidden>
+    <h1>KamKaj — इस्तेमाल की शर्तें</h1>
+    <p class="meta"><b>वर्ज़न:</b> 0.3 &nbsp;·&nbsp; <b>आख़िरी बदलाव:</b> 24 दिसंबर 2026 &nbsp;·&nbsp; <b>चलाने वाले:</b> रविशंकर तिवारी (अकेले मालिक) &nbsp;·&nbsp; <b>शिकायत अधिकारी:</b> रविशंकर तिवारी, ravit96430@gmail.com</p>
+    <p class="callout">यह हिंदी में पूरी शर्तें हैं। अगर हिंदी और अंग्रेज़ी में कोई फ़र्क़ लगे, तो अंग्रेज़ी वाली बात मानी जाएगी।</p>
+  </div>
+
+  <details class="doc-nav">
+    <summary data-en="Jump to a section" data-hi="किसी हिस्से पर जाएं">Jump to a section</summary>
+    <div data-pane="en">
+      <ol>
+        <li><a href="#t1">What KamKaj is</a></li><li><a href="#t2">Who may use it</a></li>
+        <li><a href="#t3">Your account</a></li><li><a href="#t4">No ID documents</a></li>
+        <li><a href="#t5">Job listings</a></li><li><a href="#t6">If you are a worker</a></li>
+        <li><a href="#t7">If you are hiring</a></li><li><a href="#t8">Companies and business details</a></li>
+        <li><a href="#t9">Sharing job posters</a></li><li><a href="#t10">What you must not post</a></li>
+        <li><a href="#t11">Report and block</a></li><li><a href="#t12">Safety</a></li>
+        <li><a href="#t13">Phone numbers and contact</a></li><li><a href="#t14">Platform fees</a></li>
+        <li><a href="#t15">Cancellation and no-shows</a></li><li><a href="#t16">Ratings</a></li>
+        <li><a href="#t17">Suspension and removal</a></li><li><a href="#t18">Limitation of liability</a></li>
+        <li><a href="#t19">Your responsibility for the law</a></li><li><a href="#t20">Changes to these terms</a></li>
+        <li><a href="#t21">Governing law</a></li><li><a href="#t22">Grievance Officer</a></li>
+      </ol>
+    </div>
+    <div data-pane="hi" hidden>
+      <ol>
+        <li><a href="#h1">KamKaj क्या है</a></li><li><a href="#h2">कौन इस्तेमाल कर सकता है</a></li>
+        <li><a href="#h3">आपका अकाउंट</a></li><li><a href="#h4">कोई पहचान पत्र नहीं</a></li>
+        <li><a href="#h5">काम पोस्ट करना</a></li><li><a href="#h6">अगर आप काम ढूंढ रहे हैं</a></li>
+        <li><a href="#h7">अगर आप लोग रख रहे हैं</a></li><li><a href="#h8">कंपनी और बिज़नेस की जानकारी</a></li>
+        <li><a href="#h9">नौकरी के पोस्टर शेयर करना</a></li><li><a href="#h10">क्या नहीं डालना है</a></li>
+        <li><a href="#h11">शिकायत और ब्लॉक</a></li><li><a href="#h12">सुरक्षा</a></li>
+        <li><a href="#h13">फ़ोन नंबर और संपर्क</a></li><li><a href="#h14">फ़ीस</a></li>
+        <li><a href="#h15">कैंसिल करना और न आना</a></li><li><a href="#h16">रेटिंग</a></li>
+        <li><a href="#h17">अकाउंट रोकना या हटाना</a></li><li><a href="#h18">हमारी ज़िम्मेदारी की सीमा</a></li>
+        <li><a href="#h19">क़ानून मानना आपकी ज़िम्मेदारी</a></li><li><a href="#h20">शर्तों में बदलाव</a></li>
+        <li><a href="#h21">कौन सा क़ानून लागू है</a></li><li><a href="#h22">शिकायत अधिकारी</a></li>
+      </ol>
+    </div>
+  </details>
+
+  <div data-pane="en">
+    <section class="clause" id="t1"><h2>1. What KamKaj is</h2>
+      <p>KamKaj is a technology platform that helps people and businesses who need work done find people willing to do it, and helps workers find work nearby.</p>
+      <p><strong>KamKaj is not an employer.</strong> We do not employ, supervise, direct, train or guarantee the workers who use the platform. When someone hiring and a worker agree to a job, that agreement is between the two of them. KamKaj is not a party to it.</p>
+      <p>We do not guarantee that any job will be filled, that any worker will attend, that any work will be done to a particular standard, or that anyone will pay.</p>
+    </section>
+    <section class="clause" id="t2"><h2>2. Who may use KamKaj</h2>
+      <p>You must be at least 18 years old.</p>
+      <p>You must give accurate information about yourself. Creating an account in someone else's name, or using details that are not yours, is not permitted.</p>
+      <p>One person, one account. Extra accounts used to avoid a suspension, inflate ratings, or avoid platform fees may be removed.</p>
+    </section>
+    <section class="clause" id="t3"><h2>3. Your account</h2>
+      <p>You sign in with your mobile number and a one-time code. Keep that number safe — anyone who can receive your codes can reach your account.</p>
+      <p>Tell us quickly if you think someone else has used your account.</p>
+    </section>
+    <section class="clause" id="t4"><h2>4. We do not ask for ID documents</h2>
+      <p>KamKaj does not ask for any government ID card or ID number, and does not check anyone's identity. Names, photos, skills and other profile details are written by users themselves.</p>
+      <p>Do not put an ID number or a photo of an ID card anywhere in the app — not in your profile, a job, a poster or a chat.</p>
+    </section>
+    <section class="clause" id="t5"><h2>5. Job listings</h2>
+      <p>Anyone posting a job must describe the work honestly, including where it is, when it starts, roughly how long it will take, and what they intend to pay.</p>
+      <p>Do not post:</p>
+      <ul><li>work that is illegal, or that needs a licence the worker will not have</li><li>work that is unsafe without training or equipment you are not providing</li><li>anything sexual, exploitative, or involving a minor</li><li>fake jobs, or jobs meant to collect people's details or money</li><li>jobs that ask workers to pay any fee or deposit to get the work</li><li>work that discriminates on caste, religion, sex, disability or region</li></ul>
+      <p>We may remove a listing, or hold it for review, if it seems to fall into any of these.</p>
+    </section>
+    <section class="clause" id="t6"><h2>6. If you are a worker</h2>
+      <p>You are an independent worker, not a KamKaj employee. You choose which jobs to accept.</p>
+      <p>You agree to:</p>
+      <ul><li>describe your skills and experience honestly</li><li>turn up when you have accepted a job, or tell the other person as early as you can if you cannot</li><li>do the work you agreed to do</li><li>follow reasonable safety instructions at the work site</li><li>not ask the other person to move the job off KamKaj to avoid platform fees</li></ul>
+      <p>What you write in "About me" and your skills is shown to people hiring. Do not write your phone number or other private details there.</p>
+    </section>
+    <section class="clause" id="t7"><h2>7. If you are hiring</h2>
+      <p>You may hire for yourself or your home (personal), or for a business. You agree to:</p>
+      <ul><li>describe the work honestly, including anything difficult or hazardous about it</li><li>pay the amount you agreed, when you agreed to pay it</li><li>provide a safe place to work, and any equipment you said you would provide</li><li>treat workers with respect</li><li>not ask a worker to move the job off KamKaj to avoid platform fees</li></ul>
+    </section>
+    <section class="clause" id="t8"><h2>8. Companies and business details</h2>
+      <p>If you hire for a business, you confirm you are allowed to act for that business, and that the business details you give are true.</p>
+      <p>The company name, logo, type of business, city and "about" text are shown to workers. GSTIN, CIN, official email and HR phone number are seen <strong>only by our team</strong>, to check the business.</p>
+      <p><strong>A "Verified" mark</strong> means our team checked that the business details look genuine. It does not guarantee the company's conduct, its pay, or that a job will be given.</p>
+    </section>
+    <section class="clause" id="t9"><h2>9. Sharing job posters</h2>
+      <p>You may share a photo of a job notice you saw in a public place, such as on a wall or a shop.</p>
+      <ul><li>Photograph only the notice — not people, homes, ID cards or private papers.</li><li>Add a phone number only if it is printed on the notice.</li><li>Share real notices only. Do not share notices you made up, or ones asking for money.</li></ul>
+      <p>Our team checks each poster before others can see it. Your first name, the photo, the place and the work type are shown to other signed-in users. A poster is shown for 7 days, and is hidden after 3 reports from different people.</p>
+      <p><strong>KamKaj does not check that the job on a poster is real.</strong> Never pay anyone money to get a job.</p>
+    </section>
+    <section class="clause" id="t10"><h2>10. What you must not post anywhere in the app</h2>
+      <p>This applies to jobs, posters, chat messages, "About me", company details and photos. Do not post:</p>
+      <ul><li>anything false, misleading or fraudulent</li><li>requests for money, fees or deposits in return for a job</li><li>sexual, obscene, abusive, hateful or threatening content</li><li>content that harasses or insults someone because of caste, religion, sex, disability or region</li><li>anything involving a child in a harmful way</li><li>other people's phone numbers, addresses, ID numbers or photos without their permission</li><li>anything illegal, or that breaks someone else's rights</li></ul>
+    </section>
+    <section class="clause" id="t11"><h2>11. Report and block</h2>
+      <p>You can report any job, poster, message or person from the ⋮ menu, and block anyone. A person you block cannot message you or apply to your jobs (and you cannot to theirs), and their posters and profile are hidden from you.</p>
+      <p>The person you report is not told who reported them. Our team reviews reports and may remove content, warn, suspend or remove accounts.</p>
+    </section>
+    <section class="clause" id="t12"><h2>12. Safety</h2>
+      <p>Neither KamKaj nor any check we perform can guarantee that another user is safe, honest or skilled. Use ordinary care: meet in the open where you can, tell someone where you are going, and stop if something feels wrong.</p>
+      <p>If a job turns out to be different from how it was described, you may refuse it. Tell us.</p>
+      <p><strong>Never pay money to get a job.</strong> Genuine employers do not ask for it.</p>
+      <p><strong>In an emergency, call the police (112) first. Then tell us.</strong></p>
+    </section>
+    <section class="clause" id="t13"><h2>13. Phone numbers and contact</h2>
+      <p><strong>Workers:</strong> your phone number is not shown in your profile and is never visible just from being browsed, messaged or applied to. Someone hiring can see it through the "Reveal Phone &amp; Contact" (<span lang="hi">फ़ोन नंबर देखें</span>) button — but only once you have agreed to this (see <a href="privacy-kamkaj-new.html#p3">Privacy Policy §3</a>), and only as a one-time, recorded event per person hiring. You are told every time it happens.</p>
+      <p><strong>People hiring:</strong> a revealed number is only for contacting that worker about <strong>work you have posted or are discussing with them</strong>. You may not use it for marketing, for unrelated matters, to harass or keep calling after being asked to stop, or pass it to anyone else. Misuse may lead to suspension. We cannot make you forget a number, but we can and will act on your account.</p>
+      <p>Repeatedly moving contact off the platform to avoid platform fees may be reviewed.</p>
+    </section>
+    <section class="clause" id="t14"><h2>14. Platform fees</h2>
+      <p>KamKaj may charge a fee on jobs arranged through the platform. Any fee is shown in the app before you agree to anything, and is set out in the <a href="payment-kamkaj-new.html">Payment Terms</a>. Changes apply only to jobs agreed after the change.</p>
+    </section>
+    <section class="clause" id="t15"><h2>15. Cancellation and no-shows</h2>
+      <p>See the <a href="cancellation-kamkaj-new.html">Cancellation Policy</a>. In short: cancel as early as you can. Repeated late cancellations or not turning up will affect your standing on the platform.</p>
+    </section>
+    <section class="clause" id="t16"><h2>16. Ratings</h2>
+      <p>After a completed job, each side may rate the other once. Ratings must reflect your real experience. Do not offer or accept anything for a rating, rate yourself through a second account, or use ratings to threaten someone. Manipulated ratings may be removed.</p>
+    </section>
+    <section class="clause" id="t17"><h2>17. Suspension and removal</h2>
+      <p>We may suspend or remove an account, a job or a poster that appears to break these terms — including for fraud, unsafe conduct, harassment, fake listings, asking for money, manipulated ratings, or repeated attempts to avoid platform fees.</p>
+      <p>Where it is reasonable, we will tell you why and give you a way to respond. Where the risk to others is serious, we may act first.</p>
+    </section>
+    <section class="clause" id="t18"><h2>18. Limitation of liability</h2>
+      <p>KamKaj provides a platform for people to find one another. We do not control what happens between them.</p>
+      <p>To the extent permitted by law, KamKaj is not liable for: the conduct of any user; anything posted by users, including posters; the quality, timing or safety of work; non-payment; loss or damage at a work site; or any dispute between users.</p>
+      <p>Nothing in these terms limits liability that cannot lawfully be limited, including for death or personal injury caused by our own negligence, or for fraud.</p>
+      <p>We do not guarantee the app will always be available or free of faults.</p>
+    </section>
+    <section class="clause" id="t19"><h2>19. Your responsibility for the law</h2>
+      <p>You are responsible for following the law that applies to you, including tax, minimum wages, working hours, licences, and the safety of a work site you control.</p>
+    </section>
+    <section class="clause" id="t20"><h2>20. Changes to these terms</h2>
+      <p>We may update these terms. If a change is significant, we will ask you to accept the new version in the app. We record which version you accepted and when.</p>
+    </section>
+    <section class="clause" id="t21"><h2>21. Governing law</h2>
+      <p>These terms are governed by the laws of India.</p>
+    </section>
+    <section class="clause" id="t22"><h2>22. Grievance Officer</h2>
+      <p>If you have a complaint — about another user, content in the app, your data, or us — contact our Grievance Officer:</p>
+      <p><strong>Ravishankar Tiwari</strong><br>Email: <strong>ravit96430@gmail.com</strong><br>Or use the WhatsApp help button in the app.</p>
+      <p>We will confirm we received your complaint within <strong>24 hours</strong> and resolve it within <strong>15 days</strong>.</p>
+    </section>
+  </div>
+
+  <div data-pane="hi" hidden>
+    <section class="clause" id="h1"><h2>1. KamKaj क्या है</h2>
+      <p>KamKaj एक ऐप है जो काम करवाने वाले लोगों और बिज़नेस को काम करने वालों से मिलाता है, और वर्करों को पास का काम ढूंढने में मदद करता है।</p>
+      <p><strong>KamKaj किसी को नौकरी पर नहीं रखता।</strong> हम वर्करों को काम पर नहीं रखते, उनकी देखरेख नहीं करते, उन्हें ट्रेनिंग नहीं देते, और उनके काम की गारंटी नहीं देते। जब काम देने वाला और वर्कर आपस में काम तय करते हैं, वह बात उन दोनों के बीच होती है। KamKaj उसमें शामिल नहीं है।</p>
+      <p>हम इसकी गारंटी नहीं देते कि कोई काम भर जाएगा, कोई वर्कर आएगा, काम किसी ख़ास तरीक़े से होगा, या कोई पैसे देगा।</p>
+    </section>
+    <section class="clause" id="h2"><h2>2. कौन इस्तेमाल कर सकता है</h2>
+      <p>आपकी उम्र कम से कम 18 साल होनी चाहिए।</p>
+      <p>अपने बारे में सही जानकारी दें। किसी और के नाम से अकाउंट बनाना, या ऐसी जानकारी देना जो आपकी नहीं है, मना है।</p>
+      <p>एक व्यक्ति, एक अकाउंट। रोक से बचने, रेटिंग बढ़ाने या फ़ीस से बचने के लिए बनाए गए दूसरे अकाउंट हटाए जा सकते हैं।</p>
+    </section>
+    <section class="clause" id="h3"><h2>3. आपका अकाउंट</h2>
+      <p>आप अपने मोबाइल नंबर और एक बार के कोड (OTP) से लॉगिन करते हैं। अपना नंबर संभालकर रखें — जिसे आपका कोड मिल सकता है, वह आपके अकाउंट तक पहुंच सकता है।</p>
+      <p>अगर लगे कि किसी और ने आपका अकाउंट इस्तेमाल किया है, तो हमें तुरंत बताएं।</p>
+    </section>
+    <section class="clause" id="h4"><h2>4. हम कोई पहचान पत्र नहीं मांगते</h2>
+      <p>KamKaj कोई सरकारी पहचान पत्र या उसका नंबर नहीं मांगता, और किसी की पहचान की जांच नहीं करता। नाम, फ़ोटो, काम और प्रोफ़ाइल की बाकी बातें लोग खुद लिखते हैं।</p>
+      <p>ऐप में कहीं भी — प्रोफ़ाइल, काम, पोस्टर या चैट में — किसी पहचान पत्र का नंबर या फ़ोटो न डालें।</p>
+    </section>
+    <section class="clause" id="h5"><h2>5. काम पोस्ट करना</h2>
+      <p>काम पोस्ट करने वाले को काम के बारे में सच-सच बताना होगा — कहां है, कब शुरू होगा, लगभग कितने दिन चलेगा, और कितने पैसे देंगे।</p>
+      <p>ये पोस्ट न करें:</p>
+      <ul><li>ग़ैर-क़ानूनी काम, या ऐसा काम जिसके लिए लाइसेंस चाहिए और वर्कर के पास नहीं है</li><li>ख़तरनाक काम, जब आप ट्रेनिंग या सामान नहीं दे रहे</li><li>गंदा, शोषण वाला, या बच्चों से जुड़ा कोई काम</li><li>नकली काम, या लोगों की जानकारी या पैसे लेने के लिए डाला गया काम</li><li>ऐसा काम जिसमें वर्कर से काम पाने के लिए कोई फ़ीस या जमा-पैसा मांगा जाए</li><li>जाति, धर्म, लिंग, विकलांगता या इलाके की वजह से भेदभाव वाला काम</li></ul>
+      <p>ऐसा लगने पर हम काम हटा सकते हैं या जांच के लिए रोक सकते हैं।</p>
+    </section>
+    <section class="clause" id="h6"><h2>6. अगर आप काम ढूंढ रहे हैं</h2>
+      <p>आप अपनी मर्ज़ी से काम करने वाले वर्कर हैं, KamKaj के कर्मचारी नहीं। कौन सा काम लेना है, यह आप तय करते हैं।</p>
+      <p>आप मानते हैं कि:</p>
+      <ul><li>अपने काम और अनुभव के बारे में सच बताएंगे</li><li>काम मानने के बाद पहुंचेंगे, या न आ सकें तो जितनी जल्दी हो सके बता देंगे</li><li>जो काम तय हुआ, वह करेंगे</li><li>काम की जगह पर सुरक्षा की सही बातें मानेंगे</li><li>फ़ीस से बचने के लिए काम ऐप से बाहर ले जाने को नहीं कहेंगे</li></ul>
+      <p>"मेरे बारे में" और आपके काम की जानकारी लोग रखने वालों को दिखती है। वहां अपना फ़ोन नंबर या कोई निजी बात न लिखें।</p>
+    </section>
+    <section class="clause" id="h7"><h2>7. अगर आप लोग रख रहे हैं</h2>
+      <p>आप अपने लिए या घर के काम के लिए, या किसी बिज़नेस के लिए लोग रख सकते हैं। आप मानते हैं कि:</p>
+      <ul><li>काम के बारे में सच बताएंगे, उसमें कुछ मुश्किल या ख़तरनाक हो तो वह भी</li><li>जितने पैसे तय हुए, उतने उसी समय देंगे</li><li>काम की सुरक्षित जगह और जो सामान देने को कहा, वह देंगे</li><li>वर्करों से इज़्ज़त से बात करेंगे</li><li>फ़ीस से बचने के लिए काम ऐप से बाहर ले जाने को नहीं कहेंगे</li></ul>
+    </section>
+    <section class="clause" id="h8"><h2>8. कंपनी और बिज़नेस की जानकारी</h2>
+      <p>अगर आप किसी बिज़नेस के लिए लोग रख रहे हैं, तो आपको उस बिज़नेस की तरफ़ से काम करने का हक़ होना चाहिए, और दी गई जानकारी सच होनी चाहिए।</p>
+      <p>कंपनी का नाम, लोगो, बिज़नेस का प्रकार, शहर और "कंपनी के बारे में" वर्करों को दिखता है। GSTIN, CIN, ऑफ़िस ईमेल और HR का नंबर <strong>सिर्फ़ हमारी टीम</strong> बिज़नेस की जांच के लिए देखती है।</p>
+      <p><strong>"वेरिफ़ाइड" निशान</strong> का मतलब है कि हमारी टीम को बिज़नेस की जानकारी सही लगी। यह कंपनी के बर्ताव, सैलरी, या काम मिलने की गारंटी नहीं है।</p>
+    </section>
+    <section class="clause" id="h9"><h2>9. नौकरी के पोस्टर शेयर करना</h2>
+      <p>आप किसी दीवार या दुकान जैसी खुली जगह पर लगे नौकरी के पोस्टर की फ़ोटो शेयर कर सकते हैं।</p>
+      <ul><li>सिर्फ़ पोस्टर की फ़ोटो लें — लोगों, घरों, पहचान पत्र या निजी कागज़ों की नहीं।</li><li>फ़ोन नंबर तभी डालें जब वह पोस्टर पर छपा हो।</li><li>सिर्फ़ असली पोस्टर डालें। खुद बनाए हुए या पैसे मांगने वाले पोस्टर न डालें।</li></ul>
+      <p>हर पोस्टर हमारी टीम देखती है, उसके बाद ही दूसरों को दिखता है। आपका पहला नाम, फ़ोटो, जगह और काम का प्रकार दूसरे लोगों को दिखता है। पोस्टर 7 दिन दिखता है, और अलग-अलग 3 लोगों की शिकायत पर छिप जाता है।</p>
+      <p><strong>KamKaj यह नहीं जांचता कि पोस्टर वाली नौकरी सच्ची है।</strong> नौकरी के लिए किसी को कभी पैसे न दें।</p>
+    </section>
+    <section class="clause" id="h10"><h2>10. ऐप में कहीं भी क्या नहीं डालना है</h2>
+      <p>यह काम, पोस्टर, चैट, "मेरे बारे में", कंपनी की जानकारी और फ़ोटो — सब पर लागू है। ये न डालें:</p>
+      <ul><li>झूठी, गुमराह करने वाली या धोखे की बात</li><li>नौकरी के बदले पैसे, फ़ीस या जमा-पैसा मांगना</li><li>गंदी, अश्लील, गाली-गलौज, नफ़रत या धमकी वाली बात</li><li>जाति, धर्म, लिंग, विकलांगता या इलाके को लेकर किसी को परेशान करना या बेइज़्ज़ती करना</li><li>बच्चों को नुकसान पहुंचाने वाली कोई बात</li><li>किसी और का फ़ोन नंबर, पता, पहचान नंबर या फ़ोटो, उनकी इजाज़त के बिना</li><li>कुछ भी ग़ैर-क़ानूनी, या किसी और के हक़ को तोड़ने वाला</li></ul>
+    </section>
+    <section class="clause" id="h11"><h2>11. शिकायत और ब्लॉक</h2>
+      <p>आप ⋮ मेनू से किसी भी काम, पोस्टर, मैसेज या व्यक्ति की शिकायत कर सकते हैं, और किसी को भी ब्लॉक कर सकते हैं। जिसे आप ब्लॉक करते हैं, वह आपको मैसेज नहीं कर सकता और आपके काम पर अप्लाई नहीं कर सकता (आप भी उसके काम पर नहीं), और उसके पोस्टर और प्रोफ़ाइल आपको नहीं दिखते।</p>
+      <p>जिसकी शिकायत होती है, उसे नहीं बताया जाता कि शिकायत किसने की। हमारी टीम शिकायत देखकर चीज़ हटा सकती है, चेतावनी दे सकती है, या अकाउंट रोक या हटा सकती है।</p>
+    </section>
+    <section class="clause" id="h12"><h2>12. सुरक्षा</h2>
+      <p>न KamKaj, न हमारी कोई जांच यह गारंटी दे सकती है कि दूसरा व्यक्ति सुरक्षित, ईमानदार या काबिल है। सावधानी रखें: हो सके तो खुली जगह मिलें, किसी को बताकर जाएं, और कुछ गलत लगे तो रुक जाएं।</p>
+      <p>अगर काम वैसा न निकले जैसा बताया था, तो आप मना कर सकते हैं। हमें बताएं।</p>
+      <p><strong>नौकरी पाने के लिए कभी पैसे न दें।</strong> सच्चे काम देने वाले पैसे नहीं मांगते।</p>
+      <p><strong>मुसीबत में पहले पुलिस (112) को फ़ोन करें। उसके बाद हमें बताएं।</strong></p>
+    </section>
+    <section class="clause" id="h13"><h2>13. फ़ोन नंबर और संपर्क</h2>
+      <p><strong>वर्कर:</strong> आपका फ़ोन नंबर आपकी प्रोफ़ाइल में नहीं दिखता, और प्रोफ़ाइल देखने, मैसेज करने या अप्लाई करने से भी नहीं दिखता। लोग रखने वाले "फ़ोन नंबर देखें" बटन से इसे देख सकते हैं — लेकिन सिर्फ़ तब, जब आपने इसकी मंज़ूरी दी हो (<a href="privacy-kamkaj-new.html#ph3">प्राइवेसी पॉलिसी का हिस्सा 3</a> देखें), और हर व्यक्ति सिर्फ़ एक बार। हर बार आपको बताया जाता है।</p>
+      <p><strong>लोग रखने वाले:</strong> देखा गया नंबर सिर्फ़ उस काम के बारे में बात करने के लिए है जो आपने पोस्ट किया है या जिसकी बात चल रही है। इसे विज्ञापन, दूसरे कामों, परेशान करने, मना करने के बाद भी बार-बार फ़ोन करने, या किसी और को देने के लिए इस्तेमाल न करें। ग़लत इस्तेमाल पर अकाउंट रोका जा सकता है। हम आपसे नंबर भुलवा नहीं सकते, पर आपके अकाउंट पर कार्रवाई कर सकते हैं और करेंगे।</p>
+      <p>फ़ीस से बचने के लिए बार-बार बात ऐप से बाहर ले जाने की जांच हो सकती है।</p>
+    </section>
+    <section class="clause" id="h14"><h2>14. फ़ीस</h2>
+      <p>KamKaj ऐप से तय हुए कामों पर फ़ीस ले सकता है। कोई भी फ़ीस कुछ भी तय करने से पहले ऐप में दिखाई जाएगी, और <a href="payment-kamkaj-new.html">पेमेंट की शर्तों</a> में लिखी है। बदलाव सिर्फ़ उसके बाद तय हुए कामों पर लागू होगा।</p>
+    </section>
+    <section class="clause" id="h15"><h2>15. कैंसिल करना और न आना</h2>
+      <p><a href="cancellation-kamkaj-new.html">कैंसिल करने के नियम</a> देखें। छोटे में: जितनी जल्दी हो सके कैंसिल करें। बार-बार देर से कैंसिल करने या न आने से ऐप पर आपकी साख पर असर पड़ेगा।</p>
+    </section>
+    <section class="clause" id="h16"><h2>16. रेटिंग</h2>
+      <p>काम पूरा होने के बाद दोनों एक-दूसरे को एक बार रेटिंग दे सकते हैं। रेटिंग आपके सच्चे अनुभव पर हो। रेटिंग के बदले कुछ लेना-देना, दूसरे अकाउंट से खुद को रेटिंग देना, या रेटिंग की धमकी देना मना है। ऐसी रेटिंग हटाई जा सकती है।</p>
+    </section>
+    <section class="clause" id="h17"><h2>17. अकाउंट रोकना या हटाना</h2>
+      <p>जो अकाउंट, काम या पोस्टर इन शर्तों को तोड़ता लगे, उसे हम रोक या हटा सकते हैं — जैसे धोखा, ख़तरनाक बर्ताव, परेशान करना, नकली काम, पैसे मांगना, गलत रेटिंग, या बार-बार फ़ीस से बचना।</p>
+      <p>जहां ठीक होगा, हम कारण बताएंगे और आपको अपनी बात रखने का मौका देंगे। दूसरों को ज़्यादा ख़तरा हो तो हम पहले कार्रवाई कर सकते हैं।</p>
+    </section>
+    <section class="clause" id="h18"><h2>18. हमारी ज़िम्मेदारी की सीमा</h2>
+      <p>KamKaj लोगों को आपस में मिलाने का ऐप है। उनके बीच क्या होता है, यह हमारे हाथ में नहीं है।</p>
+      <p>क़ानून जितनी छूट देता है, उतना KamKaj इनके लिए ज़िम्मेदार नहीं है: किसी का बर्ताव; लोगों के डाले काम या पोस्टर; काम की क्वालिटी, समय या सुरक्षा; पैसे न मिलना; काम की जगह पर नुकसान; या लोगों के बीच कोई झगड़ा।</p>
+      <p>जो ज़िम्मेदारी क़ानून के हिसाब से कम नहीं की जा सकती — जैसे हमारी लापरवाही से मौत या चोट, या धोखा — वह इन शर्तों से कम नहीं होती।</p>
+      <p>हम यह गारंटी नहीं देते कि ऐप हमेशा चलेगा या उसमें कोई ख़राबी नहीं आएगी।</p>
+    </section>
+    <section class="clause" id="h19"><h2>19. क़ानून मानना आपकी ज़िम्मेदारी</h2>
+      <p>टैक्स, न्यूनतम मज़दूरी, काम के घंटे, लाइसेंस, और आपकी काम की जगह की सुरक्षा — इनसे जुड़े क़ानून मानना आपकी ज़िम्मेदारी है।</p>
+    </section>
+    <section class="clause" id="h20"><h2>20. शर्तों में बदलाव</h2>
+      <p>हम ये शर्तें बदल सकते हैं। बड़ा बदलाव होने पर हम ऐप में नई शर्तें मानने को कहेंगे। आपने कौन सा वर्ज़न कब माना, यह हम दर्ज रखते हैं।</p>
+    </section>
+    <section class="clause" id="h21"><h2>21. कौन सा क़ानून लागू है</h2>
+      <p>ये शर्तें भारत के क़ानून के हिसाब से हैं।</p>
+    </section>
+    <section class="clause" id="h22"><h2>22. शिकायत अधिकारी</h2>
+      <p>किसी व्यक्ति, ऐप में डाली गई किसी चीज़, आपके डेटा, या हमारे बारे में शिकायत हो, तो हमारे शिकायत अधिकारी से संपर्क करें:</p>
+      <p><strong>रविशंकर तिवारी</strong><br>ईमेल: <strong>ravit96430@gmail.com</strong><br>या ऐप में WhatsApp मदद बटन दबाएं।</p>
+      <p>हम <strong>24 घंटे</strong> में बताएंगे कि शिकायत मिल गई है, और <strong>15 दिन</strong> में उसे हल करेंगे।</p>
+    </section>
+  </div>
+
+  <footer class="page">KamKaj</footer>
+</div>
+
+<script>
+  document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var lang = btn.getAttribute('data-lang-btn');
+      document.body.setAttribute('data-lang', lang);
+      document.querySelectorAll('[data-lang-btn]').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      document.querySelectorAll('[data-pane]').forEach(function (el) { el.hidden = el.getAttribute('data-pane') !== lang; });
+      document.querySelectorAll('[data-en][data-hi]').forEach(function (el) { el.textContent = el.getAttribute('data-' + lang); });
+    });
+  });
+</script>
+</body>
+</html>
